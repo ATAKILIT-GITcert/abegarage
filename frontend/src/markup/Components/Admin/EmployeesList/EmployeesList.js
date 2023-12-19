@@ -33,6 +33,7 @@ const EmployeesList = () => {
       console.log(res);
       if (!res.ok) {
         console.log(res.status);
+        console.log("This is also another conflict error");
         setApiError(true);
         if (res.status === 401) {
           setApiErrorMessage("Please login again");
