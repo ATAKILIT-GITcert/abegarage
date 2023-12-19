@@ -6,13 +6,13 @@ import { Routes, Route } from "react-router";
 // Import the page components 
 import Home from './markup/Pages/Home';
 import Login from './markup/Pages/Login';
-import AddEmployee from './markup/Pages/admin/AddEmployee';
+import AddEmployee from './markup/Pages/Admin/AddEmployee';
 import Unauthorized from './markup/Pages/Unauthorized';
 // Import the Orders and Customers components 
-import Orders from './markup/Pages/admin/Orders';
-import Customers from './markup/Pages/admin/Customers';
+import Orders from './markup/Pages/Admin/Orders';
+import Customers from './markup/Pages/Admin/Customers';
 // Import the Employees component 
-import Employees from './markup/Pages/admin/Employees';
+import Employees from './markup/Pages/Admin/Employees';
 
 // Import the css files 
 import "./assets/template_assets/css/bootstrap.css";
